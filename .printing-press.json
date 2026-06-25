@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-06-25T15:45:44.91774Z",
+  "printing_press_version": "4.9.0",
+  "api_name": "extrovert",
+  "cli_name": "xcli",
+  "spec_path": "https://api.goextrovert.com/client/v2/docs-json",
+  "run_id": "20260625-123955",
+  "novel_features": [
+    {
+      "name": "Campaign Status Dashboard",
+      "command": "campaign-status",
+      "description": "One-table view of all campaigns with status, prospect count, and activity \u2014 no API call gives this."
+    },
+    {
+      "name": "Bulk Prospect Import",
+      "command": "prospect-list-import",
+      "description": "Load hundreds of LinkedIn URLs from a CSV or text file into a prospect list in batches."
+    },
+    {
+      "name": "Batch Prospect Lookup",
+      "command": "prospects-batch-find",
+      "description": "Check which LinkedIn URLs from a file are already in your Extrovert account and their current status."
+    },
+    {
+      "name": "Campaign Clone with New List",
+      "command": "campaign-clone",
+      "description": "Duplicate a campaign and immediately attach a fresh empty prospect list \u2014 ready for a new outreach wave."
+    }
+  ]
+}

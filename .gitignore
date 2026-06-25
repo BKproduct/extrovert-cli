@@ -1,0 +1,36 @@
+# Binaries
+xcli
+xcli-mcp
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+dist/
+bin/
+
+# Go test artifacts
+*.test
+*.out
+coverage.txt
+
+# Config and secrets
+.env
+*.env
+config.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Printing Press internal (not for users)
+.printing-press-pii-polish.json
+.manuscripts/

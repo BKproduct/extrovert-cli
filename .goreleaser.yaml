@@ -1,0 +1,51 @@
+version: 2
+project_name: extrovert-cli
+changelog:
+  disable: true
+builds:
+  - id: xcli
+    main: ./cmd/xcli
+    binary: xcli
+    env:
+      - CGO_ENABLED=0
+    ldflags:
+      - -s -w -X github.com/BKproduct/extrovert-cli/internal/cli.version={{ .Version }}
+    targets:
+      - darwin_amd64
+      - darwin_arm64
+      - linux_amd64
+      - linux_arm64
+      - windows_amd64
+      - windows_arm64
+  - id: xcli-mcp
+    main: ./cmd/xcli-mcp
+    binary: xcli-mcp
+    env:
+      - CGO_ENABLED=0
+    ldflags:
+      - -s -w
+    targets:
+      - darwin_amd64
+      - darwin_arm64
+      - linux_amd64
+      - linux_arm64
+      - windows_amd64
+      - windows_arm64
+archives:
+  - formats: [tar.gz]
+    name_template: "{{ .ProjectName }}_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+checksum:
+  name_template: checksums.txt
+brews:
+  - name: extrovert-pp-cli
+    repository:
+      owner: bkproduct
+      name: homebrew-tap
+    homepage: "https://github.com/bkproduct/extrovert-pp-cli"
+    description: "Every Extrovert operation as a scriptable CLI — plus bulk file import, offline search, and campaign dashboards the..."
+    install: |
+      bin.install "extrovert-pp-cli"
+      bin.install "extrovert-pp-mcp"
