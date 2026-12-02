@@ -1,6 +1,6 @@
-# Binaries
-xcli
-xcli-mcp
+# Binaries (anchored to the repo root so cmd/xcli is not ignored)
+/xcli
+/xcli-mcp
 *.exe
 *.exe~
 *.dll
