@@ -4,6 +4,10 @@ All notable changes to this project are listed here. Format: [Keep a Changelog](
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-04
+
+The `v1.0.0` tag points at a commit that does not contain the `cmd/xcli` entrypoints. Use `v1.0.1` or later.
+
 ### Fixed
 - The `cmd/xcli` and `cmd/xcli-mcp` entrypoints were missing from the repository because of an unanchored `.gitignore` rule. `go install github.com/BKproduct/extrovert-cli/cmd/xcli@latest` now works.
 - `make build` and `make install` used the old binary names.
