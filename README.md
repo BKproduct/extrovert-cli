@@ -1,5 +1,7 @@
 # Extrovert CLI (`xcli`)
 
+[![CI](https://github.com/BKproduct/extrovert-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/BKproduct/extrovert-cli/actions/workflows/ci.yml)
+
 **Every Extrovert operation as a scriptable CLI — plus bulk file import, batch lookups, and campaign dashboards the MCP can't provide.**
 
 The [Extrovert MCP](https://mcp.goextrovert.com) works great inside Claude sessions but stops at the Claude boundary. `xcli` brings all 60+ API operations to your terminal, scripts, and cron jobs, and adds four power features the MCP can't do.
@@ -256,6 +258,15 @@ cd extrovert-cli
 go build -o xcli ./cmd/xcli/
 ./xcli --version
 ```
+
+## Development
+
+```bash
+make build   # builds bin/xcli
+make test
+```
+
+Work happens on a branch and is merged through a pull request. CI runs build, vet and test on every pull request. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
